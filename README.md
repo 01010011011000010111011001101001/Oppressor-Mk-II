@@ -12,7 +12,6 @@
 
 https://github.com/user-attachments/assets/6608a1e5-e262-4205-962c-e7deb339dbcb
 
-[Download the original clip](gameplay.mp4)
 
 ![Hyper Mode in game](hyper-mode.png)
 
