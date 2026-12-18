@@ -9,8 +9,6 @@
 - Fly-to-you recall, multi-spawn and a custom Hyper Mode HUD
 - Remappable keyboard and controller controls
 
-![Oppressor Mk II hovering in GTA VI](gameplay.png)
-
 ### Gameplay demo
 
 https://github.com/user-attachments/assets/6608a1e5-e262-4205-962c-e7deb339dbcb
