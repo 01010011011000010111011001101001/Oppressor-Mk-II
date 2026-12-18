@@ -10,7 +10,7 @@
 - Remappable keyboard and controller controls
 
 
-https://github.com/user-attachments/assets/6608a1e5-e262-4205-962c-e7deb339dbcb
+https://github.com/user-attachments/assets/7d69eb85-65bd-4191-bdea-531128aa4462
 
 
 ![Hyper Mode in game](hyper-mode.png)
