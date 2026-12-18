@@ -2,12 +2,14 @@
 
 **A flying bike for GTA VI Story Mode.** Lift off, skim the road, and hit **400 km/h+ boost**. When you’re done riding, call the bike back and watch it fly over to you.
 
-![Oppressor Mk II hovering in GTA VI](gameplay.png)
+![Oppressor Mk II Flight Edition: features, installation, and default controls](flight-edition-banner.png)
 
 - Hover flight, airbraking, boost and a separate **Hyper Mode**
 - Random paints, on-bike colour cycling and a Rainbow mode
 - Fly-to-you recall, multi-spawn and a custom Hyper Mode HUD
 - Remappable keyboard and controller controls
+
+![Oppressor Mk II hovering in GTA VI](gameplay.png)
 
 [Watch the gameplay clip](gameplay.mp4)
 
